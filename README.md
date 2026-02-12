@@ -20,7 +20,7 @@ FFmpeg must be installed and available in PATH.
 
 1. Create an input file in the project root:
 
-   **Option A: `urls.json`** (YouTube API format)
+   **Option A: `songs.json`** (YouTube API format)
    ```json
    {
      "latest": [
