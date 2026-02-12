@@ -1,0 +1,11 @@
+# YouTube URLs to download (one per line)
+# Lines starting with # are ignored
+#
+# NOTE: If urls.json exists, it will be used instead (YouTube API format)
+#
+# Example:
+https://www.youtube.com/watch?v=dQw4w9WgXcQ
+https://www.youtube.com/watch?v=loKoN6p0j-0
+https://www.youtube.com/watch?v=s6f1tBhX6aw
+https://www.youtube.com/watch?v=Ux1f1Q8Zxhk
+https://www.youtube.com/watch?v=vdrqA93sW-8
